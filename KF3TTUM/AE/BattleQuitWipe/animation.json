@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "mode": "Patch",
+  "target": {
+    "clip": "BattleQuitWipe_Wipe",
+    "path": "GUI_BattleQuitWipe/AEImage_Quit"
+  },
+  "expectedSourceSha256": "7377fce2f4477f2cc19070ec0582659a28b305234d8f4128e9b7eff02dd33cab",
+  "expectedTextureName": "BattleQuitWipe",
+  "expectedTextureSize": [
+    512,
+    512
+  ],
+  "texture": "BattleQuitWipe_CN.png",
+  "footages": [
+    {
+      "name": "fnt_result_quit02.png",
+      "index": 5,
+      "width": 130,
+      "height": 136,
+      "rect": [
+        233,
+        145,
+        130,
+        136
+      ]
+    },
+    {
+      "name": "fnt_result_quit05.png",
+      "index": 8,
+      "rect": [
+        138,
+        274,
+        92,
+        144
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "composition": "Wipe",
+      "index": 14,
+      "name": "fnt_result_quit01.png",
+      "positionOffset": [
+        -26.641,
+        0
+      ]
+    },
+    {
+      "composition": "Wipe",
+      "index": 15,
+      "name": "fnt_result_quit02.png",
+      "scaleMultiplier": [
+        1.0,
+        1.0
+      ],
+      "positionOffset": [
+        -2.641,
+        0
+      ],
+      "anchorOffset": [
+        -12,
+        -28
+      ]
+    },
+    {
+      "composition": "Wipe",
+      "index": 16,
+      "name": "fnt_result_quit03.png",
+      "scaleMultiplier": [
+        0.9714,
+        0.9714
+      ],
+      "positionOffset": [
+        19.5,
+        0
+      ]
+    },
+    {
+      "composition": "Wipe",
+      "index": 17,
+      "name": "fnt_result_quit04.png",
+      "positionOffset": [
+        22.641,
+        0
+      ]
+    },
+    {
+      "composition": "Wipe",
+      "index": 18,
+      "name": "fnt_result_quit05.png",
+      "positionOffset": [
+        26.641,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "mode": "Patch",
+  "target": {
+    "clip": "Battle_CutIn_BattleStart",
+    "path": "GUI_BattleFront/AEImage_BattleStart"
+  },
+  "expectedSourceSha256": "20c6def6258db155af42afc78441d4915ff0c2e59dd2d661bc3d1b1005b1bed1",
+  "expectedTextureName": "Battle",
+  "expectedTextureSize": [
+    2048,
+    2048
+  ],
+  "texture": "BattleStart_CN.png",
+  "footages": [
+    {
+      "name": "ヌル 83",
+      "index": 0,
+      "rect": [
+        300,
+        330,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "fnt_battlestart_09.png",
+      "index": 1,
+      "width": 90,
+      "height": 128,
+      "rect": [
+        402,
+        5,
+        90,
+        128
+      ]
+    },
+    {
+      "name": "fnt_battlestart_08.png",
+      "index": 2,
+      "width": 102,
+      "height": 121,
+      "rect": [
+        401,
+        144,
+        102,
+        121
+      ]
+    },
+    {
+      "name": "fnt_battlestart_07.png",
+      "index": 3,
+      "width": 123,
+      "height": 121,
+      "rect": [
+        262,
+        142,
+        123,
+        121
+      ]
+    },
+    {
+      "name": "fnt_battlestart_06.png",
+      "index": 4,
+      "width": 119,
+      "height": 123,
+      "rect": [
+        134,
+        141,
+        119,
+        123
+      ]
+    },
+    {
+      "name": "fnt_battlestart_05.png",
+      "index": 5,
+      "width": 127,
+      "height": 133,
+      "rect": [
+        0,
+        132,
+        127,
+        133
+      ]
+    },
+    {
+      "name": "ヌル 85",
+      "index": 6,
+      "rect": [
+        300,
+        330,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "eff_battlestart_04.png",
+      "index": 7,
+      "rect": [
+        4,
+        284,
+        28,
+        32
+      ]
+    },
+    {
+      "name": "eff_battlestart_03.png",
+      "index": 8,
+      "rect": [
+        36,
+        284,
+        28,
+        32
+      ]
+    },
+    {
+      "name": "fnt_battlestart_04.png",
+      "index": 9,
+      "width": 48,
+      "height": 49,
+      "rect": [
+        305,
+        43,
+        48,
+        49
+      ]
+    },
+    {
+      "name": "fnt_battlestart_03.png",
+      "index": 10,
+      "rect": [
+        300,
+        300,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "fnt_battlestart_02.png",
+      "index": 11,
+      "width": 117,
+      "height": 126,
+      "rect": [
+        132,
+        1,
+        117,
+        126
+      ]
+    },
+    {
+      "name": "fnt_battlestart_01.png",
+      "index": 12,
+      "width": 131,
+      "height": 131,
+      "rect": [
+        0,
+        0,
+        131,
+        131
+      ]
+    },
+    {
+      "name": "ヌル 84",
+      "index": 13,
+      "rect": [
+        300,
+        330,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "eff_battlestart_01.png",
+      "index": 14,
+      "rect": [
+        68,
+        284,
+        46,
+        50
+      ]
+    },
+    {
+      "name": "eff_battlestart_02.png",
+      "index": 15,
+      "rect": [
+        118,
+        284,
+        46,
+        50
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 1,
+      "name": "fnt_battlestart_09.png",
+      "positionOffset": [
+        -4.38929,
+        -3.85967
+      ],
+      "anchorOffset": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 2,
+      "name": "fnt_battlestart_08.png",
+      "positionOffset": [
+        -21.67546,
+        0.0
+      ],
+      "anchorOffset": [
+        1.0,
+        1.5
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 3,
+      "name": "fnt_battlestart_07.png",
+      "positionOffset": [
+        -18.17546,
+        0.0
+      ],
+      "anchorOffset": [
+        0.5,
+        -29.5
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 4,
+      "name": "fnt_battlestart_06.png",
+      "positionOffset": [
+        -21.17546,
+        0.0
+      ],
+      "anchorOffset": [
+        1.5,
+        0.5
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 5,
+      "name": "fnt_battlestart_05.png",
+      "positionOffset": [
+        -32.17546,
+        0.0
+      ],
+      "anchorOffset": [
+        0.5,
+        -4.5
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 15,
+      "name": "fnt_battlestart_04.png",
+      "positionOffset": [
+        -124.0,
+        0.0
+      ],
+      "anchorOffset": [
+        -1.0,
+        -0.5
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 16,
+      "name": "fnt_battlestart_04.png",
+      "positionOffset": [
+        -126.0,
+        0.0
+      ],
+      "anchorOffset": [
+        -1.0,
+        -0.5
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 17,
+      "name": "fnt_battlestart_04.png",
+      "positionOffset": [
+        -126.0,
+        0.0
+      ],
+      "anchorOffset": [
+        -1.0,
+        -0.5
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 18,
+      "name": "fnt_battlestart_03.png",
+      "enabled": false
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 19,
+      "name": "fnt_battlestart_02.png",
+      "positionOffset": [
+        -2.5,
+        15.0
+      ],
+      "anchorOffset": [
+        -7.5,
+        1.0
+      ]
+    },
+    {
+      "composition": "CutIn_BattleStart",
+      "index": 20,
+      "name": "fnt_battlestart_01.png",
+      "positionOffset": [
+        -4.5,
+        11.0
+      ],
+      "anchorOffset": [
+        5.5,
+        14.5
+      ]
+    }
+  ]
+}

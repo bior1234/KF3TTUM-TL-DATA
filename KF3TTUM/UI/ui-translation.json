@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "scene": "MainScene",
+      "path": "MainCanvasFront/SceneTitle/GUI_Title/Auth_Title/Info_All/Btn_Termsofuse/BaseImage/Txt",
+      "kind": "exact",
+      "original": "規約",
+      "translation": "使用條款"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_HelpWindow/Base/Window/Scroll View/Viewport/Content/BigGroup/0/BaseImage/Txt",
+      "kind": "exact",
+      "original": "ホーム",
+      "translation": "主畫面"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_HelpWindow/Base/Window/Scroll View/Viewport/Content/BigGroup/1/BaseImage/Txt",
+      "kind": "exact",
+      "original": "フレンズ",
+      "translation": "朋友"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_HelpWindow/Base/Window/Scroll View/Viewport/Content/BigGroup/2/BaseImage/Txt",
+      "kind": "exact",
+      "original": "クエスト",
+      "translation": "關卡"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_HelpWindow/Base/Window/Scroll View/Viewport/Content/BigGroup/3/BaseImage/Txt",
+      "kind": "exact",
+      "original": "バトル",
+      "translation": "戰鬥"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_HelpWindow/Base/Window/Scroll View/Viewport/Content/BigGroup/4/BaseImage/Txt",
+      "kind": "exact",
+      "original": "状態変化",
+      "translation": "狀態變化"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_HelpWindow/Base/Window/Scroll View/Viewport/Content/BigGroup/13/BaseImage/Txt",
+      "kind": "exact",
+      "original": "ショップ",
+      "translation": "商店"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_CmnMenu/TitleBase/Txt_Title",
+      "kind": "exact",
+      "original": "フレンズ",
+      "translation": "朋友"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_CmnMenu/TitleBase/Txt_Title",
+      "kind": "exact",
+      "original": "フレンズ成長",
+      "translation": "朋友成長"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_CmnMenu/TitleBase/Btn_Question/BaseImage/Txt",
+      "kind": "exact",
+      "original": "ヘルプ",
+      "translation": "說明"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_CharaEdit_Top/All/MenuAll/Btn_CharaGrow/BaseImage/txt",
+      "kind": "exact",
+      "original": "フレンズ",
+      "translation": "朋友"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_Home/HomeBanner/Btn_Passport/BaseImage/Txt_Time",
+      "kind": "template",
+      "original": "<size=16>残り</size>Param01",
+      "translation": "<size=16>剩餘</size>Param01"
+    },
+    {
+      "scene": "MainScene",
+      "pathSuffix": "GUI_Home/Mode_Funiture/Window_Funiture/Txt_Own",
+      "kind": "template",
+      "original": "<size=18>所持数  </size>Param01",
+      "translation": "<size=18>持有數量  </size>Param01"
+    }
+  ]
+}

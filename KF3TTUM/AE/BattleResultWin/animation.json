@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "mode": "Patch",
+  "target": {
+    "clip": "Battle_Other_Result_Win",
+    "path": "GUI_BattleFront/AEImage_Result"
+  },
+  "expectedSourceSha256": "6f003705fa67b0dcb6d772cd857cf94d3c4e55b9f99bf8766b35044a32009bc4",
+  "expectedTextureName": "Battle_Other",
+  "expectedTextureSize": [
+    1024,
+    2048
+  ],
+  "texture": "BattleResultWin_CN.png",
+  "footages": [
+    {
+      "name": "win_eff_kira01.png",
+      "index": 0,
+      "rect": [
+        286,
+        4,
+        52,
+        62
+      ]
+    },
+    {
+      "name": "win_eff_kira03.png",
+      "index": 1,
+      "rect": [
+        354,
+        4,
+        52,
+        62
+      ]
+    },
+    {
+      "name": "win_eff_kira02.png",
+      "index": 2,
+      "rect": [
+        422,
+        4,
+        52,
+        62
+      ]
+    },
+    {
+      "name": "fnt_result_win01.png",
+      "index": 3,
+      "width": 134,
+      "height": 143,
+      "rect": [
+        0,
+        2,
+        134,
+        143
+      ]
+    },
+    {
+      "name": "fnt_result_win02.png",
+      "index": 4,
+      "rect": [
+        320,
+        390,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "fnt_result_win03.png",
+      "index": 5,
+      "width": 107,
+      "height": 121,
+      "rect": [
+        155,
+        15,
+        107,
+        121
+      ]
+    },
+    {
+      "name": "fnt_result_win04.png",
+      "index": 6,
+      "width": 131,
+      "height": 140,
+      "rect": [
+        6,
+        167,
+        131,
+        140
+      ]
+    },
+    {
+      "name": "fnt_result_win05.png",
+      "index": 7,
+      "width": 91,
+      "height": 144,
+      "rect": [
+        185,
+        167,
+        91,
+        144
+      ]
+    },
+    {
+      "name": "win_eff_no01.png",
+      "index": 8,
+      "rect": [
+        286,
+        74,
+        50,
+        46
+      ]
+    },
+    {
+      "name": "win_eff_no03.png",
+      "index": 9,
+      "rect": [
+        354,
+        74,
+        50,
+        46
+      ]
+    },
+    {
+      "name": "win_eff_no02.png",
+      "index": 10,
+      "rect": [
+        422,
+        74,
+        50,
+        46
+      ]
+    },
+    {
+      "name": "ヌル 95",
+      "index": 11,
+      "rect": [
+        300,
+        390,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "win_eff_particle03.png",
+      "index": 12,
+      "rect": [
+        286,
+        144,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "win_eff_particle02.png",
+      "index": 13,
+      "rect": [
+        354,
+        144,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "win_eff_particle01.png",
+      "index": 14,
+      "rect": [
+        422,
+        144,
+        32,
+        32
+      ]
+    },
+    {
+      "name": "win_eff_fubuki04.png",
+      "index": 15,
+      "rect": [
+        286,
+        214,
+        36,
+        36
+      ]
+    },
+    {
+      "name": "win_eff_fubuki03.png",
+      "index": 16,
+      "rect": [
+        354,
+        214,
+        36,
+        36
+      ]
+    },
+    {
+      "name": "win_eff_fubuki02.png",
+      "index": 17,
+      "rect": [
+        422,
+        214,
+        36,
+        36
+      ]
+    },
+    {
+      "name": "win_eff_fubuki05.png",
+      "index": 18,
+      "rect": [
+        286,
+        284,
+        36,
+        36
+      ]
+    },
+    {
+      "name": "win_eff_fubuki01.png",
+      "index": 19,
+      "rect": [
+        354,
+        284,
+        36,
+        36
+      ]
+    },
+    {
+      "name": "win_eff_kirakira01.png",
+      "index": 20,
+      "rect": [
+        422,
+        284,
+        36,
+        36
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "composition": "Result_Win",
+      "index": 24,
+      "name": "fnt_result_win01.png",
+      "positionOffset": [
+        -2.0,
+        -5.0
+      ],
+      "anchorOffset": [
+        2.0,
+        5.0
+      ]
+    },
+    {
+      "composition": "Result_Win",
+      "index": 25,
+      "name": "fnt_result_win02.png",
+      "enabled": false
+    },
+    {
+      "composition": "Result_Win",
+      "index": 26,
+      "name": "fnt_result_win03.png",
+      "positionOffset": [
+        -11.5,
+        -27.0
+      ],
+      "anchorOffset": [
+        11.5,
+        27.0
+      ]
+    },
+    {
+      "composition": "Result_Win",
+      "index": 27,
+      "name": "fnt_result_win04.png",
+      "positionOffset": [
+        0.5,
+        -8.0
+      ],
+      "anchorOffset": [
+        -0.5,
+        8.0
+      ]
+    },
+    {
+      "composition": "Result_Win",
+      "index": 28,
+      "name": "fnt_result_win05.png",
+      "positionOffset": [
+        -0.5,
+        -4.0
+      ],
+      "anchorOffset": [
+        0.5,
+        4.0
+      ]
+    },
+    {
+      "composition": "Result_Win",
+      "index": 29,
+      "name": "fnt_result_win01.png",
+      "positionOffset": [
+        -10.9903,
+        0
+      ],
+      "anchorOffset": [
+        2.0,
+        5.0
+      ]
+    },
+    {
+      "composition": "Result_Win",
+      "index": 30,
+      "name": "fnt_result_win02.png",
+      "enabled": false
+    },
+    {
+      "composition": "Result_Win",
+      "index": 31,
+      "name": "fnt_result_win03.png",
+      "positionOffset": [
+        -95.27225,
+        0
+      ],
+      "anchorOffset": [
+        11.5,
+        27.0
+      ],
+      "scaleMultiplier": [
+        1.1723,
+        1.1723
+      ]
+    },
+    {
+      "composition": "Result_Win",
+      "index": 32,
+      "name": "fnt_result_win04.png",
+      "positionOffset": [
+        -84.0542,
+        0
+      ],
+      "anchorOffset": [
+        -0.5,
+        8.0
+      ]
+    },
+    {
+      "composition": "Result_Win",
+      "index": 33,
+      "name": "fnt_result_win05.png",
+      "positionOffset": [
+        -69.56761,
+        0
+      ],
+      "anchorOffset": [
+        0.5,
+        4.0
+      ]
+    }
+  ]
+}

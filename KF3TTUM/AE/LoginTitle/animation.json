@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "mode": "TextureOnly",
+  "target": {
+    "clip": "Login_Title_Title_All",
+    "path": "SceneTitle/GUI_Title/Auth_Title/AEimg_Title_All"
+  },
+  "expectedTextureName": "Login_Title",
+  "expectedTextureSize": [
+    512,
+    256
+  ],
+  "texture": "Login_Title_CN.png"
+}
